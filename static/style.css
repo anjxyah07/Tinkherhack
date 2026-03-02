@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Glass Effect Card */
+.main-card, .auth-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 35px;
+    width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    color: white;
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(45deg, #ff6b6b, #feca57);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Score Styling */
+.score-box {
+    text-align: center;
+}
+
+.score-box h1 {
+    font-size: 55px;
+    margin: 10px 0;
+}
+
+/* Deficiency Box */
+.def-box {
+    background: rgba(255, 0, 0, 0.25);
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+/* Recommendation Box */
+.recommendation-box {
+    background: rgba(0, 255, 0, 0.2);
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+/* Logout button */
+.logout-btn {
+    text-decoration: none;
+    background: crimson;
+    padding: 6px 12px;
+    border-radius: 15px;
+    color: white;
+}
